@@ -1,8 +1,29 @@
 # Picaviva
 
-![Picaviva](picaviva-screenshot.png)
+![Picaviva — photo manager and Picasa alternative for Windows](picaviva-screenshot.png)
 
-Download packages for **Picaviva**, a Picasa alternative for Windows — a local photo, video and music manager.
+Picaviva is a photo manager for Windows and a **Picasa alternative**. It organizes local
+photo, video and music libraries that outgrew Picasa after it was discontinued in 2016.
+
+## What Picaviva does
+
+- Opens iPhone photos (HEIC), WebP, TIFF and 14 RAW formats without converting first
+- Reads camera RAW from CR2, CR3, NEF, ARW, DNG, ORF, RW2 and RAF files
+- Plays 30+ video containers and 30+ audio formats in the same window
+- Browses by year and month, the way a Picasa library used to
+- Imports Google Takeout exports, keeping capture dates and album structure
+- Built for libraries with 100,000+ photos; everything stays on your PC
+
+No account, no upload. Your photos stay on your device.
+
+## What it doesn't do
+
+- Windows only. There is no macOS version.
+- No cloud sync, no phone app, no web access.
+- No face recognition and no automatic tagging.
+
+Download packages for **Picaviva** below. The free edition is full-featured and manages
+up to 1,000 files; the Standard edition is a one-time purchase with no file limit.
 
 ## Download
 
@@ -11,6 +32,9 @@ Full-featured free edition — no registration required.
 Latest build: [Download the latest release](../../releases/latest) · What's new: [changelog](https://picaviva.com/changelog.html)
 
 Official page: [picaviva.com/download.html](https://picaviva.com/download.html)
+
+More on picaviva.com: [Picasa alternative for Windows](https://picaviva.com/picasa-alternative.html) ·
+[HEIC viewer for Windows](https://picaviva.com/heic-viewer.html)
 
 SHA-256 checksums are published on the download page.
 
