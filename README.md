@@ -4,6 +4,7 @@
 
 Picaviva is a photo manager for Windows and a **Picasa alternative**. It organizes local
 photo, video and music libraries that outgrew Picasa after it was discontinued in 2016.
+Watch the demo: https://youtu.be/s9xAi8DeeHw 
 
 ## What Picaviva does
 
